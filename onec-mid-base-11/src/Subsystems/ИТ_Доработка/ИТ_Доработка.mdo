@@ -8,4 +8,5 @@
   <includeHelpInContents>true</includeHelpInContents>
   <includeInCommandInterface>true</includeInCommandInterface>
   <content>Catalog.ИТ_КонтактныеЛица</content>
+  <content>Catalog.ИТ_Должность</content>
 </mdclass:Subsystem>
